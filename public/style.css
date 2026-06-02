@@ -1,0 +1,25 @@
+body {
+    width: 500px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+input[type="text"] {
+    width: 180px;
+}
+
+button {
+    margin-top: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
